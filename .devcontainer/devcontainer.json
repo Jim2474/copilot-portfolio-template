@@ -1,0 +1,8 @@
+{
+  "name": "copilot-portfolio-template",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ritwickdey.LiveServer"]
+    }
+  }
+}
