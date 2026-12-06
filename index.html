@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Portfolio</title>
+  <style>
+    :root {
+      --bg: #f5f5f2;
+      --card: #fff;
+      --text: #222;
+      --muted: #666;
+      --accent: #527a5a;
+    }
+    body.dark {
+      --bg: #181b19;
+      --card: #242925;
+      --text: #f2f4f1;
+      --muted: #b7beb8;
+      --accent: #a4d3a9;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 24px;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.6 system-ui, sans-serif;
+    }
+    header, footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--muted);
+    }
+    footer {
+      margin-top: 40px;
+      border-top: 1px solid var(--muted);
+      border-bottom: 0;
+    }
+    h1, h2, h3 {
+      line-height: 1.2;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+    }
+    section {
+      margin: 40px 0;
+    }
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .card {
+      padding: 18px;
+      border-radius: 12px;
+      background: var(--card);
+    }
+    .card p, .about p {
+      color: var(--muted);
+    }
+    a {
+      color: var(--accent);
+    }
+    button {
+      padding: 8px 12px;
+      border: 1px solid var(--muted);
+      border-radius: 8px;
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+      font: inherit;
+    }
+    @media (max-width: 650px) {
+      .projects {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Your Name</h1>
+    <button id="themeToggle" type="button">Toggle dark mode</button>
+  </header>
+
+  <main>
+    <section class="about" id="about">
+      <h2>About</h2>
+      <p>
+        Hi, I’m Your Name, a [your role] who enjoys creating useful,
+        thoughtful work. I’m based in [your location].
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A short description of your project and what you contributed.</p>
+          <a href="#">View project</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>Describe the idea, tools, or outcome of this project.</p>
+          <a href="#">View project</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p>Share another project that highlights your skills.</p>
+          <a href="#">View project</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>Skill one</li>
+        <li>Skill two</li>
+        <li>Skill three</li>
+        <li>Skill four</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> Your Name</span>
+    <a href="mailto:hello@example.com">Contact</a>
+  </footer>
+
+  <script>
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
